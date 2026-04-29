@@ -3,6 +3,8 @@ name: Simple CI
 on:
   push:
     branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
 
 jobs:
   check:
@@ -12,5 +14,5 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
-      - name: Verify project
-        run: echo "CI is working"s
+      - name: Basic check
+        run: echo "Code pushed successfully and CI is working"
